@@ -84,7 +84,7 @@ def predict_sentiment(text, threshold=0.6, model_choice='Naive Bayes'):
 # ======================
 # STREAMLIT UI
 # ======================
-st.title("Analisis Sentimen SVM & Naive Bayes")
+st.title("Analisis Sentimen Aplikasi Lightroom dengan Algoritma SVM & Naive Bayes")
 
 # Sidebar for settings
 with st.sidebar:
@@ -159,4 +159,5 @@ if st.button("Analisis Sentimen", type="primary"):
         st.progress(int(max_prob * 100))
         
     else:
+
         st.warning("Mohon masukkan teks untuk dianalisis.")
